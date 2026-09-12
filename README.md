@@ -4,7 +4,6 @@
 </p>
 
 <!--  Intro -->
-<h2 align="center">HAVE A PLEASANT DAY</h2>
 
 <h3 align="center">
 AI Enthusiast | Machine Learning Explorer | Data-Driven Problem Solver
