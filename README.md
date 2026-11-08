@@ -1,21 +1,3 @@
-<!-- 🌊 Animated Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=180&section=header&text=Ayesha%20Yousaf&fontSize=35&fontColor=ffffff&animation=fadeIn" />
-</p>
-
-<!--  Intro -->
-
-<h3 align="center">
-AI Enthusiast | Machine Learning Explorer | Data-Driven Problem Solver
-</h3>
-
-<!-- ✨ Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00C2FF&center=true&vCenter=true&lines=Building+Real+World+AI+Solutions;ExEXEXExploring+Machine+Learning+%26+Deep+Learning;Always+Learning+%26+Growing" />
-</p>
-
----
-
 ## Hey! Lookup Here
 
 - 🔭 Working on **AI-based research & real-world ML projects**
