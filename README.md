@@ -1,4 +1,4 @@
-## Hey! Lookup Here
+## Great to see you!
 
 - 🔭 Working on **AI-based research & real-world ML projects**
 - 🌱 Currently learning **Automation & Advanced AI Systems**
