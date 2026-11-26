@@ -1,73 +1,39 @@
-## Great to see you!
+# Hi, I'm Ayesha Yousaf
 
-- 🔭 Working on **AI-based research & real-world ML projects**
-- 🌱 Currently learning **Automation & Advanced AI Systems**
-- 🤝 Open to collaborate on **AI / ML / Deep Learning Projects**
-- 💬 Ask me about **Machine Learning, Deep Learning, Data Science**
-- 📫 Email: **ayeshayousaf.cs@gmail.com**
-- 🌐 Portfolio: [GitHub](https://github.com/ayesha-yousaf5)
+Final-year BS Computer Science student at the Islamia University of Bahawalpur, working on machine learning and computer vision. I build AI tools for agriculture and healthcare, with a focus on users in Pakistan (English and Urdu).
+
+**Interests:** computer vision · deep learning · LLM agents and RAG · AI for agriculture and health
 
 ---
 
-## 🌐 Connect With Me
+### Featured projects
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ayesha-yousaf-77337a270" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-  </a>
-  
-  <a href="https://instagram.com/ayesha_yousaf._" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="45"/>
-  </a>
+**[CDCNSA: Crop Disease Classification & Severity Analysis](https://github.com/ayesha-yousaf5/CDCNSA)**
+Crop-health assistant for 10 crops. It classifies diseases from leaf photos (ResNet50, DINOv2, EfficientNet), estimates severity with a U-Net lesion-segmentation model, and includes a bilingual English/Urdu farmer chatbot with RAG and voice.
+`PyTorch` `FastAPI` `U-Net` `RAG` `Groq`
 
-  <a href="https://kaggle.com/ayeshaayeshayousaf" target="_blank">
-    <img src="https://skillicons.dev/icons?i=kaggle" height="45"/>
-  </a>
-</p>
+**[MedScribe AI](https://github.com/ayesha-yousaf5/medscribe-ai-deployment)** *(hackathon team project)*
+Agentic radiology assistant. It classifies chest X-rays with ResNet18, explains the result with Grad-CAM, writes a structured clinical report, and translates a patient summary into five languages.
+`LangGraph` `PyTorch` `Grad-CAM` `Streamlit`
 
----
+**[IUB Chatbot](https://github.com/ayesha-yousaf5/iub-chatbot)**
+University assistant that runs fully on local hardware. It answers from a structured knowledge base first and falls back to RAG for open questions.
+`Python` `RAG` `ChromaDB` `Ollama`
 
-##  Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,git,figma,postgres,tensorflow,opencv" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" height="45"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="45"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="45"/>
-</p>
+**[Cotton Disease Classifier](https://github.com/ayesha-yousaf5/cotton-detection)**
+CNN that detects 5 cotton diseases plus healthy leaves from photos or a webcam, shows English/Urdu labels, and suggests treatments.
+`TensorFlow` `Streamlit`
 
 ---
 
-##  Featured Projects
+### Tools
 
-<p align="center">
-  🔹 AI-Based Disease Detection System  
-  🔹 Research papers experience
-  🔹  Student chatbot
-  🔹  ML based Loan approval Prediction 
-</p>
+**Languages:** Python, C++, SQL, HTML/CSS
+**ML / AI:** PyTorch, TensorFlow, scikit-learn, OpenCV, LangGraph, pandas
+**Other:** Git, PostgreSQL, Streamlit, FastAPI, Figma
 
 ---
 
-##  GitHub Insights
+### Contact
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayesha-yousaf5&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayesha-yousaf5&theme=tokyonight" height="160"/>
-</p>
-
----
-
-##  Personal Motto
-
-<p align="center">
-  <i>"Designing intelligent systems today for a smarter tomorrow."</i>
-</p>
-
-<!-- 🌊 Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=100&section=footer"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/ayesha-yousaf-77337a270) · [Kaggle](https://kaggle.com/ayeshaayeshayousaf) · ayeshayousaf.cs@gmail.com
