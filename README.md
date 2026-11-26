@@ -8,28 +8,28 @@ Final-year BS Computer Science student at the Islamia University of Bahawalpur, 
 
 ### Featured projects
 
-**[CDCNSA: Crop Disease Classification & Severity Analysis](https://github.com/ayesha-yousaf5/CDCNSA)**
-Crop-health assistant for 10 crops. It classifies diseases from leaf photos (ResNet50, DINOv2, EfficientNet), estimates severity with a U-Net lesion-segmentation model, and includes a bilingual English/Urdu farmer chatbot with RAG and voice.
+**[CDCNSA: Crop Disease Classification & Severity Analysis](https://github.com/ayesha-yousaf5/CDCNSA)**  
+Crop-health assistant for 10 crops. It classifies diseases from leaf photos (ResNet50, DINOv2, EfficientNet), estimates severity with a U-Net lesion-segmentation model, and includes a bilingual English/Urdu farmer chatbot with RAG and voice.  
 `PyTorch` `FastAPI` `U-Net` `RAG` `Groq`
 
-**[MedScribe AI](https://github.com/ayesha-yousaf5/medscribe-ai-deployment)** *(hackathon team project)*
-Agentic radiology assistant. It classifies chest X-rays with ResNet18, explains the result with Grad-CAM, writes a structured clinical report, and translates a patient summary into five languages.
+**[MedScribe AI](https://github.com/ayesha-yousaf5/medscribe-ai-deployment)** *(hackathon team project)*  
+Agentic radiology assistant. It classifies chest X-rays with ResNet18, explains the result with Grad-CAM, writes a structured clinical report, and translates a patient summary into five languages.  
 `LangGraph` `PyTorch` `Grad-CAM` `Streamlit`
 
-**[IUB Chatbot](https://github.com/ayesha-yousaf5/iub-chatbot)**
-University assistant that runs fully on local hardware. It answers from a structured knowledge base first and falls back to RAG for open questions.
+**[IUB Chatbot](https://github.com/ayesha-yousaf5/iub-chatbot)**  
+University assistant that runs fully on local hardware. It answers from a structured knowledge base first and falls back to RAG for open questions.  
 `Python` `RAG` `ChromaDB` `Ollama`
 
-**[Cotton Disease Classifier](https://github.com/ayesha-yousaf5/cotton-detection)**
-CNN that detects 5 cotton diseases plus healthy leaves from photos or a webcam, shows English/Urdu labels, and suggests treatments.
+**[Cotton Disease Classifier](https://github.com/ayesha-yousaf5/cotton-detection)**  
+CNN that detects 5 cotton diseases plus healthy leaves from photos or a webcam, shows English/Urdu labels, and suggests treatments.  
 `TensorFlow` `Streamlit`
 
 ---
 
 ### Tools
 
-**Languages:** Python, C++, SQL, HTML/CSS
-**ML / AI:** PyTorch, TensorFlow, scikit-learn, OpenCV, LangGraph, pandas
+**Languages:** Python, C++, SQL, HTML/CSS  
+**ML / AI:** PyTorch, TensorFlow, scikit-learn, OpenCV, LangGraph, pandas  
 **Other:** Git, PostgreSQL, Streamlit, FastAPI, Figma
 
 ---
