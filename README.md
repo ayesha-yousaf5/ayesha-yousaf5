@@ -20,7 +20,7 @@ Agentic radiology assistant. It classifies chest X-rays with ResNet18, explains 
 University assistant that runs fully on local hardware. It answers from a structured knowledge base first and falls back to RAG for open questions.  
 `Python` `RAG` `ChromaDB` `Ollama`
 
-**[Cotton Disease Classifier](https://github.com/ayesha-yousaf5/cotton-detection)**  
+**[Cotton Disease Classifier](https://github.com/ayesha-yousaf5/cotton-disease-classification)**  
 CNN that detects 5 cotton diseases plus healthy leaves from photos or a webcam, shows English/Urdu labels, and suggests treatments.  
 `TensorFlow` `Streamlit`
 
