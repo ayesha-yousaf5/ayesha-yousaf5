@@ -12,6 +12,10 @@ Final-year BS Computer Science student at the Islamia University of Bahawalpur, 
 Crop-health assistant for 10 crops. It classifies diseases from leaf photos (ResNet50, DINOv2, EfficientNet), estimates severity with a U-Net lesion-segmentation model, and includes a bilingual English/Urdu farmer chatbot with RAG and voice.  
 `PyTorch` `FastAPI` `U-Net` `RAG` `Groq`
 
+**[Cognify](https://github.com/ayesha-yousaf5/cognify)**  
+Research paper reader. It writes notes on the whole paper, checks that every sentence the AI quotes is really in the paper, and includes a chatbot, quiz and mind map.  
+`FastAPI` `Groq` `PyMuPDF` `JavaScript`
+
 **[MedScribe AI](https://github.com/ayesha-yousaf5/medscribe-ai-deployment)** *(hackathon team project)*  
 Agentic radiology assistant. It classifies chest X-rays with ResNet18, explains the result with Grad-CAM, writes a structured clinical report, and translates a patient summary into five languages.  
 `LangGraph` `PyTorch` `Grad-CAM` `Streamlit`
@@ -21,7 +25,7 @@ University assistant that runs fully on local hardware. It answers from a struct
 `Python` `RAG` `ChromaDB` `Ollama`
 
 **[Cotton Disease Classifier](https://github.com/ayesha-yousaf5/cotton-disease-classification)**  
-CNN that detects 5 cotton diseases plus healthy leaves from photos or a webcam, shows English/Urdu labels, and suggests treatments.  
+CNN that classifies 5 cotton diseases plus healthy leaves from photos or a webcam, shows English/Urdu labels, and suggests treatments.  
 `TensorFlow` `Streamlit`
 
 ---
