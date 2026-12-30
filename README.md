@@ -20,7 +20,7 @@ Research paper reader. It writes notes on the whole paper, checks that every sen
 Agentic radiology assistant. It classifies chest X-rays with ResNet18, explains the result with Grad-CAM, writes a structured clinical report, and translates a patient summary into five languages.  
 `LangGraph` `PyTorch` `Grad-CAM` `Streamlit`
 
-**[IUB Chatbot](https://github.com/ayesha-yousaf5/iub-chatbot)**  
+**[IUB Chatbot](https://github.com/ayesha-yousaf5/iub-chatbot)** · [Try it live](https://iub-student-chatbot.streamlit.app)  
 University assistant that runs fully on local hardware. It answers from a structured knowledge base first and falls back to RAG for open questions.  
 `Python` `RAG` `ChromaDB` `Ollama`
 
