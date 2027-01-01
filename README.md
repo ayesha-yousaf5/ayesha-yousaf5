@@ -2,6 +2,8 @@
 
 Final-year BS Computer Science student at the Islamia University of Bahawalpur, working on machine learning and computer vision. I build AI tools for agriculture and healthcare, with a focus on users in Pakistan (English and Urdu).
 
+**Portfolio:** [ayesha-yousaf5.github.io](https://ayesha-yousaf5.github.io)
+
 **Interests:** computer vision · deep learning · LLM agents and RAG · AI for agriculture and health
 
 ---
@@ -36,4 +38,4 @@ CNN that classifies 5 cotton diseases plus healthy leaves from photos or a webca
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/ayesha-yousaf-77337a270) · [Kaggle](https://kaggle.com/ayeshaayeshayousaf) · ayeshayousaf.cs@gmail.com
+[Portfolio](https://ayesha-yousaf5.github.io) · [LinkedIn](https://www.linkedin.com/in/ayesha-yousaf-77337a270) · [Kaggle](https://kaggle.com/ayeshaayeshayousaf) · ayeshayousaf.cs@gmail.com
