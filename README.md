@@ -16,10 +16,6 @@ Crop-health assistant for 10 crops. It classifies diseases from leaf photos (Res
 Research paper reader. It writes notes on the whole paper, checks that every sentence the AI quotes is really in the paper, and includes a chatbot, quiz and mind map.  
 `FastAPI` `Groq` `PyMuPDF` `JavaScript`
 
-**[MedScribe AI](https://github.com/ayesha-yousaf5/medscribe-ai-deployment)** *(hackathon team project)*  
-Agentic radiology assistant. It classifies chest X-rays with ResNet18, explains the result with Grad-CAM, writes a structured clinical report, and translates a patient summary into five languages.  
-`LangGraph` `PyTorch` `Grad-CAM` `Streamlit`
-
 **[IUB Chatbot](https://github.com/ayesha-yousaf5/iub-chatbot)** · [Try it live](https://iub-student-chatbot.streamlit.app)  
 University assistant that runs fully on local hardware. It answers from a structured knowledge base first and falls back to RAG for open questions.  
 `Python` `RAG` `ChromaDB` `Ollama`
@@ -33,7 +29,7 @@ CNN that classifies 5 cotton diseases plus healthy leaves from photos or a webca
 ### Tools
 
 **Languages:** Python, C++, SQL, HTML/CSS  
-**ML / AI:** PyTorch, TensorFlow, scikit-learn, OpenCV, LangGraph, pandas  
+**ML / AI:** PyTorch, TensorFlow, scikit-learn, OpenCV, pandas  
 **Other:** Git, PostgreSQL, Streamlit, FastAPI, Figma
 
 ---
